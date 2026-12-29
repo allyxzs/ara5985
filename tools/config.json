@@ -1,0 +1,33 @@
+{
+ "n": 5985,
+ "name": "Rural Know-How Planner",
+ "function": "Collection of countryside recipes and preserves",
+ "palette": "#e9c46a",
+ "layout": "field",
+ "port": 59850,
+ "defaults": [
+  54.0,
+  13.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  40.5,
+  5.06,
+  21.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned rural know-how entries",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 22 h64 v76 H28 Z\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M42 44 h36 M42 62 h36 M42 80 h22\" stroke=\"#e9c46a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
