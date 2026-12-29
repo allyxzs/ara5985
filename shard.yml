@@ -1,0 +1,10 @@
+name: ara5985
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Know-How Planner — Collection of countryside recipes and preserves (ARA 5985, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5985:
+    main: src/main.cr
